@@ -1,0 +1,19 @@
+# Wordrobe
+
+> Names for the parts of a system. Every name is a real, short word that cannot be heard as another. The first letter gives the kind (C command, T tool or API call, S service, R role, D document, E event, P policy); the syllable count gives the effect (1 read only, 2 changes things, 3 destructive or reaches outside).
+
+Pick names from the word pool, never invent them. Before using a name, check it against the clash rule: Two names clash when their sounds (ARPAbet, stress removed) differ by at most one sound changed, added or removed. Exact sound-alikes of other common words are already excluded.
+
+## Rules
+
+- [rules.json](https://aleksandrmakarov-ci.github.io/wordrobe/rules.json): the rule, the kind and effect codes, the clash rule, series patterns (ladder, set, run), themes, familiarity levels and how to ask.
+
+## Data
+
+- [pool.json](https://aleksandrmakarov-ci.github.io/wordrobe/pool.json): 1,835 words. Fields: word, theme, syllables, sounds (ARPAbet, stress removed), zipf (familiarity), assoc (association themes).
+- [ladders.json](https://aleksandrmakarov-ci.github.io/wordrobe/ladders.json): words sharing their written and spoken start with rising syllables (Cab, Cabin, Cabinet).
+
+## Licenses
+
+- Word data CC BY-SA 4.0, from the CMU Pronouncing Dictionary, WordNet 3.0 and wordfreq: [NOTICE.txt](https://aleksandrmakarov-ci.github.io/wordrobe/NOTICE.txt).
+- Code MIT: [LICENSE.txt](https://aleksandrmakarov-ci.github.io/wordrobe/LICENSE.txt).

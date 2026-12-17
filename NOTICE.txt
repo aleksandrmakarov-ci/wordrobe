@@ -1,0 +1,26 @@
+Wordrobe uses data from three sources. Their terms apply to the data files
+in this folder (pool.json, ladders.json, and the copies embedded in index.html).
+
+CMU Pronouncing Dictionary
+  Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+  BSD 2-clause license, full text in LICENSES/cmudict.txt.
+  Source of every word's pronunciation (the "sounds" fields).
+
+WordNet 3.0
+  WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved.
+  Princeton WordNet license, full text in LICENSES/wordnet.txt.
+  Used to select concrete nouns and assign themes.
+
+wordfreq, by Robyn Speer (https://github.com/rspeer/wordfreq)
+  Data licensed under Creative Commons Attribution-ShareAlike 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/).
+  Source of the familiarity values (the "zipf" fields). Because pool.json
+  and ladders.json contain values derived from this data, they are
+  distributed under CC BY-SA 4.0.
+  wordfreq is built on: Google Books Ngrams (http://books.google.com/ngrams);
+  the Leeds Internet Corpus; Wikipedia; ParaCrawl; OPUS OpenSubtitles 2018,
+  from the OpenSubtitles project (http://www.opensubtitles.org/); and the
+  SUBTLEX word lists by Marc Brysbaert et al., which are freely available
+  data (http://crr.ugent.be/programs-data/subtitle-frequencies).
+
+The hand-picked association word lists and the rules are part of this project.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aleksandrmakarov-ci.github.io/wordrobe/sitemap.xml

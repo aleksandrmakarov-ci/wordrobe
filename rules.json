@@ -1,0 +1,53 @@
+{
+ "rule": "Every name is a real, short word that cannot be heard as another.",
+ "codified": {
+  "first_letter_is_kind": {
+   "command": "C",
+   "tool or API call": "T",
+   "service": "S",
+   "role": "R",
+   "document": "D",
+   "event": "E",
+   "policy": "P"
+  },
+  "syllables_are_effect": {
+   "1": "read only",
+   "2": "changes things",
+   "3": "destructive or reaches outside"
+  },
+  "letters_note": "Letters are fixed: one letter per kind, so each kind draws its own words. Themes filter every kind alike.",
+  "origin": "NATO reporting names (ASCC): first letter is the category, syllable count the engine type."
+ },
+ "clash": "Two names clash when their sounds (ARPAbet, stress removed) differ by at most one sound changed, added or removed. Exact sound-alikes of other common words are already excluded.",
+ "series": {
+  "ladder": "Words sharing their written and spoken start, each adding syllables (Cab, Cabin, Cabinet). For tiers such as network nodes; syllables then mean tier, not effect. Data: ladders.json.",
+  "set": "N words with the same first letter and syllable count, none clashing with each other or with names in use, optionally one theme. For peers such as services. Data: pool.json.",
+  "run": "One theme, one word per letter in alphabet order from a start letter, optionally one syllable count, letters with no word skipped. For numbered instances. Data: pool.json."
+ },
+ "associations": {
+  "themes": [
+   "network: knots",
+   "network: webs and spiders",
+   "cloud: cloud names",
+   "cloud: weather",
+   "storage: vessels",
+   "data flow: water",
+   "security: forts and locks",
+   "timing: timepieces",
+   "messaging: signals",
+   "compute: workshop",
+   "monitoring: lookouts",
+   "testing: lab bench",
+   "telemetry: bedside monitor",
+   "diagnosis: clinic"
+  ],
+  "meaning": "Word families a domain already uses: knots for network nodes, cloud names for cloud services, vessels for storage. pool.json lists them per word under \"assoc\"; words that are only there have theme null.",
+  "familiarity": "Known in their field, so any familiarity setting shows them (zipf >= 1.5)."
+ },
+ "familiarity": {
+  "everyday": 4.0,
+  "familiar": 3.5,
+  "rarer": 3.0
+ },
+ "how_to_ask": "State the pattern (ladder, set or run), the letter, syllable count, size or length, any theme, and the names already in use. Check every chosen name against the clash rule."
+}
